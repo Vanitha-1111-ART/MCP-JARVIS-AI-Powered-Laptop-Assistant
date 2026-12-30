@@ -1,0 +1,23 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments & bytecode
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Runtime logs & personal data
+*.log
+jarvis_log.txt
+jarvis_memory.json
+jarvis_notes.txt
+
+# Local archive / OS / IDE files
+jarvis/
+.DS_Store
+.vscode/
+.idea/

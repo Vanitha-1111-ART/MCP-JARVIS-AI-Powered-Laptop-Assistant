@@ -1,0 +1,10 @@
+fastmcp
+psutil
+openai
+python-dotenv
+fastapi
+uvicorn
+SpeechRecognition
+pyttsx3
+PyAudio
+pytest
